@@ -6,3 +6,9 @@
 - playing with `stack`, creating HelloWorld... additional troubles due to using haskell in docker (far from being pro in this)
 - googled for light web frameworks / libs... chosen `warp`, added it to dependency (hope I did it right)... While `stack` (or `cabal`?) is downloading it I wonder, if these guys have idea what "light" means... :)
 - succeeded in starting basic warp example, found myself lacking knowledge of incoming docker ports setup (fixed)
+
+### day 2
+- tried to make `post` updating some state and `get` returning it
+- broke my brain around io and monads related stuff
+- kicked around bytestrings, conversion, imports, cabal hiding
+- ended up with code updating and reading file
