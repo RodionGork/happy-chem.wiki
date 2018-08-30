@@ -12,3 +12,8 @@
 - broke my brain around io and monads related stuff
 - kicked around bytestrings, conversion, imports, cabal hiding
 - ended up with code updating and reading file
+- at evening played a bit with neo4j, read about hasbolt and some auxiliary topics
+- failed to try hasbolt from ghci (supposedly due to not understanding required imports)
+
+### day 3
+- after some kicking succeeded in running two example lines of hasbolt readme, printing nodes
