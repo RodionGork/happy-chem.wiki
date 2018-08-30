@@ -18,3 +18,4 @@
 ### day 3
 - after some kicking succeeded in running two example lines of hasbolt readme, printing nodes
 - btw, found `movie-database` example by P.Yakovlev and pondered whether I should try to modify it for my purposes - however, dismissed the idea as the code is bit more advanced than I intend my solution to be
+- oh my, at last I have an endpoint returning `Molecule` as fetched from Db by its Id (breaks on wrong Id, sure)
