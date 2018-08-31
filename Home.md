@@ -19,3 +19,7 @@
 - after some kicking succeeded in running two example lines of hasbolt readme, printing nodes
 - btw, found `movie-database` example by P.Yakovlev and pondered whether I should try to modify it for my purposes - however, dismissed the idea as the code is bit more advanced than I intend my solution to be
 - oh my, at last I have an endpoint returning `Molecule` as fetched from Db by its Id (breaks on wrong Id, sure)
+
+### day 4
+- spent several hours trying to make general function for http response, which can accept some "showable" type or optionally `Maybe`, returning 404 only if it got Maybe with Nothing
+- at last realized the approach probably is too erlangish and instead made functions return unified results; don't feel very pleased but it looks less or more sane
