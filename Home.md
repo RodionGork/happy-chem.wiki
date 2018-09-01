@@ -22,4 +22,14 @@
 
 ### day 4
 - spent several hours trying to make general function for http response, which can accept some "showable" type or optionally `Maybe`, returning 404 only if it got Maybe with Nothing
-- at last realized the approach probably is too erlangish and instead made functions return unified results; don't feel very pleased but it looks less or more sane
+- at last realized the approach probably is too "erlangish" and instead made functions return unified results; don't feel very pleased but it looks less or more sane
+- implemented `post` for adding molecules
+
+### day 5
+- started with code sanitizing (imports etc)
+
+---
+### Complaints
+- Wai/Warp don't look like prettily documented, see for example [responseFile](http://hackage.haskell.org/package/wai-3.2.1.2/docs/Network-Wai.html#v:responseFile), here `FilePart` relies on guessing
+- mess of `C8`, `LC8`, `Text` and others
+- hasbolt throws errors (?) on database errors - and it seems the language don't have means to specify this in signatures
