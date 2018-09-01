@@ -28,9 +28,15 @@
 ### day 5
 - some code sanitizing (grooming imports etc)
 - learned about `responseFile` and created simple web UI along with endpoints
+- for now UI allows browse molecules and add them
+- learned a bit about typeclasses to change `show` of Molecule
+- started adding `Catalyst`, but found some generalization may take place
+- created typeclass `Persistent` for entities, refactored them to separate files
+- added endpoint for retrieving `Catalyst`, going to continue with generalization
 
 ---
 ### Complaints
 - Wai/Warp don't look like prettily documented, see for example [responseFile](http://hackage.haskell.org/package/wai-3.2.1.2/docs/Network-Wai.html#v:responseFile), here `FilePart` relies on guessing
 - mess of `C8`, `LC8`, `Text` and others
 - hasbolt throws errors (?) on database errors - and it seems the language don't have means to specify this in signatures
+- record fields are global for the module, I understand what it is for, but seems like people don't feel it very convenient :(
