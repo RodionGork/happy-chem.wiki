@@ -26,7 +26,8 @@
 - implemented `post` for adding molecules
 
 ### day 5
-- started with code sanitizing (imports etc)
+- some code sanitizing (grooming imports etc)
+- learned about `responseFile` and created simple web UI along with endpoints
 
 ---
 ### Complaints
