@@ -34,6 +34,14 @@
 - created typeclass `Persistent` for entities, refactored them to separate files
 - added endpoint for retrieving `Catalyst`, going to continue with generalization
 
+### day 6
+- at this point I feel myself more sure in my ways with haskell
+- continued generalization, ended with endpoints for `Catalyst`
+- kicked around trying to make entities either of `Read` or `Readable` - at last come to conclusion that I can't find out how to return the specific type - so left it for future (with some simple workaround)
+- added support for `Reaction` (only storing endpoint for now, as retrieving should show it with all incident edges and nodes)
+- prepared more test data and created random graph generator (curl poster for it is yet wanted)
+- added endpoints and DB methods for storing all three relations, looks nice in DB browser
+
 ---
 ### Complaints
 - Wai/Warp don't look like prettily documented, see for example [responseFile](http://hackage.haskell.org/package/wai-3.2.1.2/docs/Network-Wai.html#v:responseFile), here `FilePart` relies on guessing
