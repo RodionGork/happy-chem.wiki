@@ -42,6 +42,13 @@
 - prepared more test data and created random graph generator (curl poster for it is yet wanted)
 - added endpoints and DB methods for storing all three relations, looks nice in DB browser
 
+### day 7
+- learned about query for searching the path and added endpoint
+- added UI for Catalysts and Reactions
+- added endpoints for adding Reaction components (links) and then UI for them
+- worked long to create representation of all components when fetching reaction
+- added UI elements for `path_find` endpoint
+
 ---
 ### Complaints
 - Wai/Warp don't look like prettily documented, see for example [responseFile](http://hackage.haskell.org/package/wai-3.2.1.2/docs/Network-Wai.html#v:responseFile), here `FilePart` relies on guessing
