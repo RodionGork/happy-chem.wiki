@@ -48,6 +48,11 @@
 - added endpoints for adding Reaction components (links) and then UI for them
 - worked long to create representation of all components when fetching reaction
 - added UI elements for `path_find` endpoint
+- extended `README` and created demo video
+
+### day 8
+- recollected idea to add env variables (`Config.hs` module)
+- final run of `hlint` to cleanup "redundant brackets" etc
 
 ---
 ### Complaints
